@@ -43,10 +43,12 @@ const UI = {
   bn: { home: 'হোম', provider: 'প্রোভাইডার', slotGame: (p) => `${p}-এর স্লট গেম`,
         promoEyebrow: 'প্রমোশন', promoTitle: 'KK8 অফার ও খবর', allPromos: 'সব প্রমোশন',
         prev: 'আগের ব্যানার', next: 'পরের ব্যানার', banner: 'ব্যানার', language: 'ভাষা', country: 'বাংলাদেশ',
+        blog: 'ব্লগ', blogLatest: 'KK8 ব্লগ থেকে সর্বশেষ', allPosts: 'সব লেখা', readMore: 'পুরো লেখা পড়ুন',
         nav: ['হোম', 'স্লট', 'লাইভ ক্যাসিনো', 'স্পোর্টস', 'প্রমোশন', 'অ্যাপ', 'ডিপোজিট', 'সাধারণ প্রশ্নোত্তর'] },
   en: { home: 'Home', provider: 'provider', slotGame: (p) => `slot game by ${p}`,
         promoEyebrow: 'Promotions', promoTitle: 'KK8 offers and news', allPromos: 'All promotions',
         prev: 'Previous banner', next: 'Next banner', banner: 'Banner', language: 'Language', country: 'Bangladesh',
+        blog: 'Blog', blogLatest: 'Latest from the KK8 blog', allPosts: 'All articles', readMore: 'Read the full article',
         nav: ['Home', 'Slots', 'Live Casino', 'Sports', 'Promotions', 'App', 'Deposit', 'FAQ'] },
 };
 const ui = () => UI[LANG];
@@ -244,6 +246,55 @@ function heroCarousel() {
 </section>`;
 }
 
+/* ------------------------------------------------------------------- blog */
+
+/** A blog post's date as readers in that language write it: "১ ডিসেম্বর, ২০২৬" / "1 December 2026".
+ *  Dates are Bangladesh calendar dates (YYYY-MM-DD), so format them on the Dhaka clock. */
+const fmtDate = (ymd, lang = LANG) => new Intl.DateTimeFormat(lang === 'bn' ? 'bn-BD' : 'en-GB',
+  { dateStyle: 'long', timeZone: 'Asia/Dhaka' }).format(new Date(`${ymd}T12:00:00+06:00`));
+
+/** Every post built in the current language, newest first, with that language's fields. */
+const postsInLang = () => pages
+  .filter((p) => p.template === 'post' && avail[LANG].has(p.slug))
+  .map((p) => ({ ...p, ...(LANG === DEFAULT_LANG ? {} : p[LANG]) }))
+  .sort((a, b) => b.published.localeCompare(a.published) || a.slug.localeCompare(b.slug));
+
+/** One post as a card. `hTag` keeps the outline right: h2 on the blog index, h3 under the
+ *  homepage section's own h2. Cards sit outside .prose-bn, so their utilities apply as written. */
+const postCard = (p, hTag) => `<li class="flex flex-col rounded-base border border-brand-hair bg-white p-6 transition hover:border-brand-blue hover:shadow-sm">
+      <p class="text-xs font-semibold text-brand-slate"><time datetime="${p.published}">${fmtDate(p.published)}</time></p>
+      <${hTag} class="mt-2 text-lg font-extrabold leading-bn-tight text-brand-navy"><a href="${pagePath(p.slug)}" class="hover:text-brand-blue">${esc(p.h1)}</a></${hTag}>
+      <p class="mt-2 flex-1 text-sm leading-bn text-brand-slate">${esc(p.excerpt)}</p>
+      <a href="${pagePath(p.slug)}" class="mt-4 text-sm font-bold text-brand-blue underline" aria-label="${ui().readMore}: ${esc(p.h1)}">${ui().readMore}</a>
+    </li>`;
+
+/** The blog index: every post. */
+function blogList() {
+  const posts = postsInLang();
+  return `<ul class="grid gap-6 sm:grid-cols-2">
+    ${posts.map((p) => postCard(p, 'h2')).join('\n    ')}
+  </ul>`;
+}
+
+/** Homepage block: the three newest posts. New pages get found sooner when the homepage —
+ *  the most-crawled URL on the site — links to them. Empty until a post exists. */
+function latestPosts() {
+  const posts = postsInLang().slice(0, 3);
+  if (!posts.length) return '';
+  return `<section class="section pt-0" aria-labelledby="blog-heading">
+  <div class="flex items-end justify-between gap-4">
+    <div>
+      <p class="eyebrow">${ui().blog}</p>
+      <h2 id="blog-heading" class="mt-3 text-2xl font-extrabold text-brand-navy">${ui().blogLatest}</h2>
+    </div>
+    <a href="${pagePath('blog')}" class="text-sm font-bold text-brand-blue underline">${ui().allPosts}</a>
+  </div>
+  <ul class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    ${posts.map((p) => postCard(p, 'h3')).join('\n    ')}
+  </ul>
+</section>`;
+}
+
 /** The image a page leads with, so head() can preload it ahead of CSS. */
 function lcpImage(page) {
   if (page.banner) return cfg.categoryBanners?.[page.banner]?.src;
@@ -334,12 +385,30 @@ function schemaBlocks(page) {
     // search box. Declaring one would be a schema-only claim (CLAUDE.md §9).
   });
 
-  if (page.schema.includes('BreadcrumbList')) out.push({
-    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: ui().home, item: pageUrl('index') },
-      { '@type': 'ListItem', position: 2, name: page.h1, item: url },
-    ],
+  // Mirrors the visible breadcrumb: Home / Blog / post for posts, Home / page otherwise.
+  if (page.schema.includes('BreadcrumbList')) {
+    const trail = [[ui().home, pageUrl('index')]];
+    if (page.parent === 'blog') trail.push([ui().blog, pageUrl('blog')]);
+    trail.push([page.h1, url]);
+    out.push({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: trail.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+    });
+  }
+
+  // Author is the brand itself, not an invented person — no reviewer theatre (CLAUDE.md §4).
+  if (page.schema.includes('BlogPosting')) out.push({
+    '@context': 'https://schema.org', '@type': 'BlogPosting',
+    headline: page.h1, description: page.meta, url, mainEntityOfPage: url,
+    inLanguage: L().hreflang,
+    datePublished: page.published,
+    dateModified: page.updated || page.published,
+    image: `${cfg.baseUrl}${cfg.ogImage}`,
+    author: { '@type': 'Organization', name: cfg.siteName, url: pageUrl('index') },
+    publisher: {
+      '@type': 'Organization', name: cfg.brand,
+      logo: { '@type': 'ImageObject', url: `${cfg.baseUrl}/assets/img/logo.png` },
+    },
   });
 
   if (page.schema.includes('FAQPage') && page.faq?.length) out.push({
@@ -372,7 +441,8 @@ ${alternates}
   <meta name="theme-color" content="${cfg.themeColor}">
   <meta name="robots" content="${INDEXING ? 'index,follow,max-image-preview:large' : 'noindex,nofollow'}">
   <meta name="rating" content="adult">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="${page.template === 'post' ? 'article' : 'website'}">${page.template === 'post' ? `
+  <meta property="article:published_time" content="${page.published}">` : ''}
   <meta property="og:site_name" content="${esc(cfg.siteName)}">
   <meta property="og:locale" content="${L().locale}">${twins.filter((l) => l !== LANG).map((l) => `
   <meta property="og:locale:alternate" content="${cfg.langs[l].locale}">`).join('')}
@@ -429,6 +499,9 @@ for (const base of pages) {
     trustMarks: trustMarks(),
     gameGrid: gameGrid(),
     heroCarousel: page.slug === 'index' ? heroCarousel() : '',
+    latestPosts: page.slug === 'index' ? latestPosts() : '',
+    blogList: page.slug === 'blog' ? blogList() : '',
+    postDate: page.published ? fmtDate(page.published) : '',
     banner: page.banner ? cfg.categoryBanners?.[page.banner] : undefined,
     moneyUrl: moneyUrl(),
     year: new Date().getFullYear(),
@@ -447,6 +520,7 @@ for (const base of pages) {
 
   const html = tokens(includes(partial('layout')), { ...ctx, content }, page.slug);
   const out = outOf(page.slug, lang);
+  mkdirSync(dirname(join(ROOT, out)), { recursive: true });   // blog/<post>.html, en/blog/<post>.html
   writeFileSync(join(ROOT, out), html);
   built.push({ page, html, out, lang });
 }
@@ -514,6 +588,15 @@ function lastmod(src) {
     return git('log', '-1', '--format=%cs', '--', src) || today;
   } catch { return today; }
 }
+/** The blog index and the homepage change whenever a post is added (both list posts), even
+ *  though their own source files don't — so they take the newest post's date if it is later. */
+function pageLastmod(page, lang) {
+  const own = lastmod(srcOf(page.slug, lang));
+  if (page.slug !== 'blog' && page.slug !== 'index') return own;
+  const posts = built.filter((b) => b.lang === lang && b.page.template === 'post')
+    .map((b) => lastmod(srcOf(b.page.slug, lang)));
+  return [own, ...posts].sort().at(-1);
+}
 writeFileSync(join(ROOT, 'sitemap.xml'),
 `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.w3.org/1999/sitemap/0.9"
@@ -522,7 +605,7 @@ ${built.map(({ page, lang }) => {
   const twins = LANGS.filter((l) => avail[l].has(page.slug));
   return `  <url>
     <loc>${pageUrl(page.slug, lang)}</loc>
-    <lastmod>${lastmod(srcOf(page.slug, lang))}</lastmod>
+    <lastmod>${pageLastmod(page, lang)}</lastmod>
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>
 ${twins.map((l) => `    <xhtml:link rel="alternate" hreflang="${cfg.langs[l].hreflang}" href="${pageUrl(page.slug, l)}"/>`).join('\n')}
@@ -613,7 +696,7 @@ for (const { page, html, out, lang } of built) {
     if (href.startsWith('/assets/')) continue;
     const pre = href.match(PREFIXED);
     const l = pre ? pre[1] : DEFAULT_LANG;
-    const m = (pre ? pre[2] : href).match(/^\/(?:([\w-]+)\.html)?$/);
+    const m = (pre ? pre[2] : href).match(/^\/(?:([\w-]+(?:\/[\w-]+)*)\.html)?$/);
     if (!m) { fail(out, 6, `unrecognised internal link: ${href}`); continue; }
     if (!avail[l]?.has(m[1] || 'index')) fail(out, 6, `internal link to a page not built in ${l}: ${href}`);
   }
@@ -654,6 +737,18 @@ for (const { page, html, out, lang } of built) {
   }
   if (/(বাংলাদেশে\s+(?:এটি\s+)?বৈধ|আইনত\s+বৈধ|legal\s+in\s+Bangladesh)/i.test(text))
     fail(out, 9, 'appears to claim gambling is legal in Bangladesh');
+}
+
+// 14 — blog posts: a real publication date, filed under /blog/, with a card excerpt in every
+//      language they are built in. A post without these renders a broken card or schema.
+for (const p of pages.filter((x) => x.template === 'post')) {
+  const where = `${p.slug}.html`;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(p.published || '')) fail(where, 14, '"published" must be YYYY-MM-DD');
+  else if (p.published > todayBD()) fail(where, 14, `"published" ${p.published} is in the future`);
+  if (p.updated && !/^\d{4}-\d{2}-\d{2}$/.test(p.updated)) fail(where, 14, '"updated" must be YYYY-MM-DD');
+  if (p.parent !== 'blog' || !p.slug.startsWith('blog/')) fail(where, 14, 'posts need "parent": "blog" and a "blog/<slug>" slug');
+  for (const l of LANGS.filter((x) => avail[x].has(p.slug)))
+    if (!(l === DEFAULT_LANG ? p : p[l])?.excerpt) fail(where, 14, `no "excerpt" for ${l}`);
 }
 
 // 10 — a primary keyword may be targeted by exactly one page across BOTH properties.

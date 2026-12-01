@@ -440,6 +440,67 @@
         "h1": "KK8 Promotions Hub — All Promotions by Product",
         "meta": "Every KK8 promotion sorted by product — slots, live casino, sports and rebates. An offer directory for players in Bangladesh."
       }
+    },
+    {
+      "slug": "blog",
+      "template": "blog",
+      "tier": 3,
+      "pageClass": "content",
+      "priority": "0.6",
+      "changefreq": "weekly",
+      "primaryKeyword": "kk8 blog",
+      "secondary": [
+        "kk8 bangladesh tips",
+        "kk8 guide"
+      ],
+      "title": "KK8 ব্লগ — বেটিং গাইড, টিপস ও আপডেট | বাংলাদেশ",
+      "h1": "KK8 Bangladesh ব্লগ — গাইড, টিপস ও আপডেট",
+      "meta": "KK8 Bangladesh-এর ব্লগ: ক্রিকেট ও স্পোর্টস বেটিং গাইড, গেম ও প্রমোশনের ব্যাখ্যা এবং নিরাপদে খেলার পরামর্শ — প্রতিটি তথ্য অফিসিয়াল প্ল্যাটফর্ম থেকে যাচাই করা।",
+      "schema": [
+        "BreadcrumbList"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured — Ahrefs and OpenSEO credits exhausted 2026-12-01",
+      "volumeNote": "Index page for the FOC blog series (client request, 2026-11-25). Exists to give posts a crawlable home and a /blog/ folder.",
+      "en": {
+        "title": "KK8 Blog — Betting Guides, Tips & Updates | Bangladesh",
+        "h1": "KK8 Blog — Guides, Tips and Updates for Bangladesh",
+        "meta": "The KK8 Bangladesh blog: cricket and sports betting guides, plain explanations of games and promotions, and advice on playing safely — every fact checked against the official platform."
+      }
+    },
+    {
+      "slug": "blog/kk8-cricket-betting-guide",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-01",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 cricket betting",
+      "secondary": [
+        "kk8 cricket",
+        "9wickets kk8",
+        "cricket betting bangladesh"
+      ],
+      "title": "KK8 ক্রিকেট বেটিং গাইড — 9Wickets-এ বাজি ধরার নিয়ম | বাংলাদেশ",
+      "h1": "KK8 ক্রিকেট বেটিং: বাংলাদেশের প্লেয়ারদের জন্য পূর্ণাঙ্গ গাইড",
+      "meta": "KK8 Bangladesh-এ ক্রিকেট বেটিং: 9Wickets কোথায় পাবেন, প্রধান বেটিং মার্কেট, টি-টোয়েন্টি-ওয়ানডে-টেস্টের পার্থক্য, বৃষ্টি ও DLS নিয়ম এবং দায়িত্বশীল বেটিং।",
+      "excerpt": "ক্রিকেটে প্রথম বাজির আগে যা জানা দরকার: KK8-এর স্পোর্টস বিভাগে 9Wickets কোথায়, কোন মার্কেট কী বোঝায়, আর ফরম্যাট ও আবহাওয়া কীভাবে ফলাফল বদলে দেয়।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured — Ahrefs and OpenSEO credits exhausted 2026-12-01; Google BD autocomplete shows cricket-betting demand (bpl betting tips/app/site/odds)",
+      "verified": "2026-12-01 on prekk8.com/bd/: Sports = 9Wickets (HOT, first), SBOBET, CMD368, BTI; 50% sports reload; 0.8% sportsbook daily rebate. BPL 2026-27 cancelled (UNB, ProPakistani) — post is evergreen, no season dates.",
+      "en": {
+        "title": "KK8 Cricket Betting Guide — How to Bet with 9Wickets | Bangladesh",
+        "h1": "KK8 Cricket Betting: A Complete Guide for Players in Bangladesh",
+        "meta": "How KK8 cricket betting works in Bangladesh: where to find 9Wickets, the main cricket markets, T20 vs ODI vs Test, rain and DLS rules, and betting responsibly.",
+        "excerpt": "What to know before your first cricket bet: where 9Wickets sits in KK8's sports section, what each market means, and how format and weather change a result."
+      }
     }
   ]
 }

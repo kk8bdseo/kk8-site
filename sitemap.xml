@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kk8bd.site/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/"/>
@@ -146,8 +146,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/promotions-hub.html"/>
   </url>
   <url>
+    <loc>https://kk8bd.site/blog.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.site/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/blog.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.site/blog/kk8-cricket-betting-guide.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/blog/kk8-cricket-betting-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.site/en/blog/kk8-cricket-betting-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/blog/kk8-cricket-betting-guide.html"/>
+  </url>
+  <url>
     <loc>https://kk8bd.site/en/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/"/>
@@ -288,5 +306,23 @@
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/promotions-hub.html"/>
     <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.site/en/promotions-hub.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/promotions-hub.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.site/en/blog.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.site/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/blog.html"/>
+  </url>
+  <url>
+    <loc>https://kk8bd.site/en/blog/kk8-cricket-betting-guide.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://kk8bd.site/blog/kk8-cricket-betting-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BD" href="https://kk8bd.site/en/blog/kk8-cricket-betting-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kk8bd.site/blog/kk8-cricket-betting-guide.html"/>
   </url>
 </urlset>

@@ -1,0 +1,34 @@
+<section class="border-b border-brand-hair bg-brand-tint">
+  <div class="mx-auto max-w-6xl px-4 py-10">
+    <nav aria-label="Breadcrumb" class="mb-4 text-xs text-brand-slate">
+      <a href="/en/" class="underline hover:text-brand-blue">Home</a>
+      <span aria-hidden="true"> / </span><a href="/en/blog.html" class="underline hover:text-brand-blue">Blog</a>
+      <span aria-hidden="true"> / </span><span class="font-semibold text-brand-navy">{{page.h1}}</span>
+    </nav>
+    <h1 class="max-w-3xl text-2xl font-black leading-bn-tight text-brand-navy sm:text-4xl">{{page.h1}}</h1>
+    <p class="mt-4 text-sm text-brand-slate">
+      Published <time datetime="{{page.published}}">{{postDate}}</time> · {{siteName}} · {{minAge}}+ · Responsible gaming
+    </p>
+  </div>
+</section>
+
+<article class="section prose-bn max-w-3xl">
+{{content}}
+</article>
+
+<div class="section max-w-3xl pt-0">
+  <div class="rounded-base bg-brand-navy p-6 text-white sm:p-8">
+    <p class="text-xl font-extrabold">Get started with KK8 Bangladesh</p>
+    <p class="mt-2 text-sm leading-bn text-white/75">
+      Open an account or log in, and pay with Bangladeshi payment methods including bKash, Nagad and Rocket.
+    </p>
+    <div class="mt-5 flex flex-wrap gap-3">
+      <a href="{{moneyUrl}}" rel="nofollow noopener" target="_blank" class="btn-primary">Register now</a>
+      <a href="/en/login.html" class="btn-secondary">KK8 login</a>
+    </div>
+  </div>
+  <div class="mt-8">
+    <!-- include: rg-notice -->
+  </div>
+  <p class="mt-8 text-sm"><a href="/en/blog.html" class="font-bold text-brand-blue underline">← All KK8 blog articles</a></p>
+</div>
