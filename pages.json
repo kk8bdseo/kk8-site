@@ -500,7 +500,80 @@
         "h1": "KK8 Cricket Betting: A Complete Guide for Players in Bangladesh",
         "meta": "How KK8 cricket betting works in Bangladesh: where to find 9Wickets, the main cricket markets, T20 vs ODI vs Test, rain and DLS rules, and betting responsibly.",
         "excerpt": "What to know before your first cricket bet: where 9Wickets sits in KK8's sports section, what each market means, and how format and weather change a result."
-      }
+      },
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "blog/kk8-welcome-bonus",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-07",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 welcome bonus",
+      "secondary": [
+        "kk8 188 free credit",
+        "kk8 300% bonus",
+        "kk8 registration bonus"
+      ],
+      "title": "KK8 ওয়েলকাম বোনাস: ৳১৮৮ ফ্রি ক্রেডিট নাকি ৩০০%? | বাংলাদেশ",
+      "h1": "KK8 ওয়েলকাম বোনাস: ৳১৮৮ ফ্রি ক্রেডিট নেবেন, নাকি ৩০০%?",
+      "meta": "KK8 Bangladesh-এর ৳১৮৮ ফ্রি ক্রেডিট ও ৩০০% স্লটস ওয়েলকাম বোনাসের তুলনা: টার্নওভার, সময়সীমা, কোন স্লটে চলে, আর কোনটি আপনার জন্য মানানসই।",
+      "excerpt": "নতুন সদস্যদের দুটি অফার একসঙ্গে নেওয়া যায় না। কোনটিতে কত টার্নওভার, কোথায় ব্যবহার করবেন, আর কোনটি বেছে নেবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "2026-12-31 on kk8bdbest.com/bd/promotion (live): 300% = LUCKY365 only, max BDT 30,000, min deposit BDT 500, x30 on deposit+bonus, new members once; BDT 188 = all slots excl. PG Soft and King Midas, x25 = BDT 4,700, once; both 30 days, not combinable, one per person/household/IP.",
+      "en": {
+        "title": "KK8 Welcome Bonus: BDT 188 Free Credit or 300%? | Bangladesh",
+        "h1": "KK8 Welcome Bonus: Take the BDT 188 Free Credit or the 300%?",
+        "meta": "KK8 Bangladesh's BDT 188 free credit and 300% slots welcome bonus compared: turnover, time limits, which slots they work on, and which one suits you.",
+        "excerpt": "New members can't run both offers at once. How much turnover each one asks for, where you can use it, and how to choose."
+      },
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "updated": "2026-12-31"
+    },
+    {
+      "slug": "blog/kk8-daily-check-in-rebate",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-17",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 daily check-in",
+      "secondary": [
+        "kk8 rebate",
+        "kk8 daily rebate",
+        "kk8 check in bonus"
+      ],
+      "title": "KK8 দৈনিক চেক-ইন ও রিবেট: কোনটিতে কত পাবেন | বাংলাদেশ",
+      "h1": "KK8 দৈনিক চেক-ইন বোনাস ও রিবেট: কোনটিতে কত পাবেন",
+      "meta": "KK8 Bangladesh-এর দৈনিক চেক-ইন বোনাস ও রিবেটের পুরো হিসাব: প্রোভাইডার অনুযায়ী রিবেটের হার, দশ দিনের চেক-ইন লক্ষ্য, টার্নওভার ও শর্ত।",
+      "excerpt": "২% রিবেট আসলে কোন গেমে, ৳৭,৭৭৭ পেতে মোট কত বাজি ধরতে হয়, আর দুটির মধ্যে কোনটির শর্ত সহজ।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "2026-12-31 on kk8bdbest.com/bd/promotion (live): slot rebate Lucky365 2 / JILI, Pragmatic, Monkey King, Microslot 1.2 / JDB, FaChai, PG Soft, Playtech 1.0 / King Midas 0.8; live Sexy, Evolution 0.8, Hot Road, Big Gaming, Playtech Live 0.7; sports 0.8; 1x turnover, paid 12:00. Check-in ladder days 1-10 sums to 7,777 bonus and 55,400 bets, x25.",
+      "en": {
+        "title": "KK8 Daily Check-In and Rebate: What Each One Pays | Bangladesh",
+        "h1": "KK8 Daily Check-In Bonus and Rebate: What Each One Pays",
+        "meta": "KK8 Bangladesh daily check-in and rebate figures in full: rebate rates by provider, the ten-day check-in targets, turnover rules and what to watch for.",
+        "excerpt": "Which games really pay the 2% rebate, how much betting the BDT 7,777 check-in takes, and which of the two has easier terms."
+      },
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "updated": "2026-12-31"
     }
   ]
 }
