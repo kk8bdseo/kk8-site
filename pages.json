@@ -574,6 +574,114 @@
       },
       "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
       "updated": "2026-12-31"
+    },
+    {
+      "slug": "blog/kk8-hot-slots",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-03",
+      "updated": "2026-12-31",
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 slots",
+      "secondary": [
+        "jili kk8",
+        "lucky365 slots",
+        "kk8 hot games"
+      ],
+      "title": "KK8 হট স্লট: JILI ও Lucky365-এর জনপ্রিয় গেম | বাংলাদেশ",
+      "h1": "KK8-এর হট স্লট: JILI, Lucky365 ও অন্যান্য জনপ্রিয় গেম",
+      "meta": "KK8 Bangladesh-এর Hot Games সারির স্লটগুলো: JILI, Lucky365, Pragmatic Play ও অন্যান্য, কোনটিতে ডেমো আছে, কোনটিতে কত রিবেট, আর খেলার আগে কী দেখবেন।",
+      "excerpt": "হোমপেজের Hot Games সারির এগারোটি স্লট, কোনটিতে ডেমো আছে, কোনটিতে ২% রিবেট, আর আসল টাকায় খেলার আগে কী দেখবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "2026-12-31 on kk8bdbest.com/bd/ (live): Hot Games row, provider names and Demo buttons as shown; slots menu = Lucky365, JILI, Monkey King, Pragmatic Play, PG Soft, JDB, Playtech, Microslot, FaChai, King Midas; 50% slots reload max BDT 500, min BDT 200, x18, weekly, excl. PG Soft and King Midas.",
+      "en": {
+        "title": "KK8 Slots: Hot Games from JILI and Lucky365 | Bangladesh",
+        "h1": "KK8 Slots: The Hot Games from JILI, Lucky365 and More",
+        "meta": "The KK8 slots in the Hot Games row for Bangladesh: JILI, Lucky365, Pragmatic Play and more, which ones have a demo, their rebate rates and what to check first.",
+        "excerpt": "The eleven slots in the Hot Games row, which ones have a demo, which earn the 2% rebate, and what to check before you play for real money."
+      }
+    },
+    {
+      "slug": "blog/kk8-baccarat-guide",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-10",
+      "updated": "2026-12-31",
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 baccarat",
+      "secondary": [
+        "live baccarat bangladesh",
+        "baccarat rules",
+        "kk8 live baccarat"
+      ],
+      "title": "KK8 ব্যাকারাট গাইড: নিয়ম, বাজি ও হাউস এজ | বাংলাদেশ",
+      "h1": "KK8 ব্যাকারাট: নতুনদের জন্য নিয়ম ও বাজির হিসাব",
+      "meta": "KK8 Bangladesh-এ লাইভ ব্যাকারাট খেলার সহজ গাইড: কার্ডের মান, রাউন্ডের নিয়ম, ব্যাংকার-প্লেয়ার-টাই বাজির হাউস এজ, আর কোন প্রোভাইডারে টেবিল পাবেন।",
+      "excerpt": "নিয়ম সহজ, সিদ্ধান্ত একটিই। ব্যাংকার, প্লেয়ার ও টাই বাজির খরচ কত, আর KK8-এ টেবিল কোথায় পাবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "Standard 8-deck baccarat mathematics (Banker 1.06%, Player 1.24%, Tie 14.36% at 8:1). 2026-12-31 on kk8bdbest.com/bd/ (live): live casino = Sexy, Evolution, Playtech Live, Big Gaming, Hot Road; rebate 0.8/0.8/0.7/0.7/0.7; 10% live reload max BDT 2,000, min BDT 500, x25, weekly.",
+      "en": {
+        "title": "KK8 Baccarat Guide: Rules, Bets and House Edge | Bangladesh",
+        "h1": "KK8 Baccarat: The Rules and the Bets for Beginners",
+        "meta": "A simple guide to live baccarat at KK8 Bangladesh: card values, how a round works, the house edge on Banker, Player and Tie, and which providers have tables.",
+        "excerpt": "Simple rules and just one decision to make. What the Banker, Player and Tie bets really cost, and where to find a table on KK8."
+      }
+    },
+    {
+      "slug": "blog/kk8-football-betting-guide",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-24",
+      "updated": "2026-12-31",
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 football betting",
+      "secondary": [
+        "kk8 epl betting",
+        "sbobet kk8",
+        "asian handicap bangladesh"
+      ],
+      "title": "KK8 ফুটবল বেটিং গাইড: EPL, অডস ও হ্যান্ডিক্যাপ | বাংলাদেশ",
+      "h1": "KK8 ফুটবল বেটিং: মার্কেট, এশিয়ান হ্যান্ডিক্যাপ ও বোনাসের গাইড",
+      "meta": "KK8 Bangladesh-এ ফুটবল বেটিং: SBOBET, CMD368 ও BTI, প্রধান মার্কেট, এশিয়ান হ্যান্ডিক্যাপের সহজ ব্যাখ্যা এবং ৫০% স্পোর্টস রিলোড বোনাসের আসল শর্ত।",
+      "excerpt": "কোন প্রোভাইডার খুলবেন, −০.৭৫ হ্যান্ডিক্যাপ মানে কী, আর ৫০% স্পোর্টস বোনাস কোন কোন লিগে চলে।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "2026-12-31 on kk8bdbest.com/bd/ (live): football on SBOBET, CMD368, BTI; 50% sports reload = SBO only, max BDT 1,000, min BDT 200, x18 on deposit+bonus, weekly, listed leagues, min decimal odds 1.7, no eSports/virtual/early cash-out; 0.8% rebate on all four.",
+      "en": {
+        "title": "KK8 Football Betting Guide: EPL, Odds, Handicap | Bangladesh",
+        "h1": "KK8 Football Betting: Markets, Asian Handicap and the Bonus",
+        "meta": "KK8 football betting in Bangladesh: SBOBET, CMD368 and BTI, the main markets, Asian handicap made simple, and the real terms of the 50% sports reload bonus.",
+        "excerpt": "Which provider to open, what a −0.75 handicap means, and which leagues the 50% sports bonus really covers."
+      }
     }
   ]
 }
