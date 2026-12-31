@@ -682,6 +682,78 @@
         "meta": "KK8 football betting in Bangladesh: SBOBET, CMD368 and BTI, the main markets, Asian handicap made simple, and the real terms of the 50% sports reload bonus.",
         "excerpt": "Which provider to open, what a −0.75 handicap means, and which leagues the 50% sports bonus really covers."
       }
+    },
+    {
+      "slug": "blog/kk8-official-link",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-14",
+      "updated": "2026-12-31",
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 official link",
+      "secondary": [
+        "kk8 link",
+        "kk8 new link",
+        "kk8 bangladesh link"
+      ],
+      "title": "KK8 অফিসিয়াল লিংক: আসল ঠিকানা চেনার উপায় | বাংলাদেশ",
+      "h1": "KK8 অফিসিয়াল লিংক: আসল সাইট খুঁজুন ও সেভ করুন",
+      "meta": "বাংলাদেশে KK8-এর অফিসিয়াল লিংক কোনটি, এক মিনিটে যেকোনো ঠিকানা কীভাবে যাচাই করবেন, লিংক না খুললে কী করবেন, আর বুকমার্ক করে নিরাপদ থাকবেন কীভাবে।",
+      "excerpt": "আসল ঠিকানা কোনটি, এক মিনিটে কীভাবে যাচাই করবেন, আর লিংক না খুললে কী করবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "2026-12-31: kk8bdbest.com/bd/ loads with Log In and Register. Social accounts as listed on the platform 2026-12-01.",
+      "en": {
+        "title": "KK8 Official Link: How to Find the Real Site | Bangladesh",
+        "h1": "KK8 Official Link: Find the Real Site and Save It",
+        "meta": "The KK8 official link for Bangladesh, how to check any address in one minute, what to do if the link will not open, and how to save it so you never search again.",
+        "excerpt": "Which address is the real one, how to check a link in one minute, and what to do when it will not open."
+      }
+    },
+    {
+      "slug": "blog/kk8-deposit-problems",
+      "template": "post",
+      "parent": "blog",
+      "published": "2026-12-21",
+      "updated": "2026-12-31",
+      "publishedNote": "Dated to the original December blog schedule at the client's request (2026-12-31, told the posts were going up late); actually written and published 2026-12-31.",
+      "tier": 3,
+      "pageClass": "post",
+      "priority": "0.6",
+      "changefreq": "monthly",
+      "primaryKeyword": "kk8 deposit problem",
+      "secondary": [
+        "kk8 deposit pending",
+        "bkash deposit not received",
+        "nagad deposit problem"
+      ],
+      "title": "KK8 ডিপোজিট সমস্যা: বিকাশ ও নগদের সমাধান | বাংলাদেশ",
+      "h1": "KK8 ডিপোজিট সমস্যা: টাকা জমা না হলে কী করবেন",
+      "meta": "KK8 Bangladesh-এ বিকাশ, নগদ, রকেট বা উপায়ের ডিপোজিট জমা হয়নি? প্রচলিত কারণ, ধাপে ধাপে সমাধান, আর কাস্টমার সার্ভিসকে কী কী তথ্য পাঠাবেন।",
+      "excerpt": "ওয়ালেটে টাকা কেটেছে, কিন্তু ব্যালেন্স বদলায়নি? আগে কী করবেন, আর সাপোর্টকে কী পাঠাবেন।",
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "bdVolume": 0,
+      "volumeSource": "Not measured (Ahrefs and OpenSEO credits exhausted 2026-12-01)",
+      "verified": "General wallet guidance. KK8 facts consistent with the live deposit page: rails from site.config.json, minimum deposit varies daily, support through live chat.",
+      "en": {
+        "title": "KK8 Deposit Problem: Fixes for bKash and Nagad | Bangladesh",
+        "h1": "KK8 Deposit Problem: What to Do When Money Is Missing",
+        "meta": "KK8 deposit problem in Bangladesh? Common causes for bKash, Nagad, Rocket and Upay deposits, what to do in which order, and what to send customer service.",
+        "excerpt": "The money left your wallet but your balance has not moved? What to do first, and what to send support."
+      }
     }
   ]
 }
